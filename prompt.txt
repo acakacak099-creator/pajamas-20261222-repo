@@ -1,0 +1,1 @@
+Build a fresh entry for the make.fun bounty "The Funniest One-Line Excuse for Wearing Pajamas All Day" (u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-baee6a76): a program that writes one funny line, 1-200 characters, to /output/entry.txt.
